@@ -12,7 +12,7 @@ packages = [
 python = "^3.10"
 pyrogram = { git = "https://github.com/KurimuzonAkuma/pyrogram.git", tag = "v2.1.32" }
 pycryptodomex = "3.17.0"
-pyyaml = "6.0.1"
+pyyaml = "6.0.3"
 sqlalchemy = "2.0.29"
 alembic = "1.13.1"
 uuid7 = "^0.1.0"
