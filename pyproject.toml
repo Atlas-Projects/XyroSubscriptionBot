@@ -25,7 +25,7 @@ psycopg2-binary = "^2.9.9"
 python-dateutil = "^2.9.0.post0"
 
 [tool.poetry.group.dev.dependencies]
-yapf = "^0.40.2"
+yapf = ">=0.40.2,<0.44.0"
 
 [tool.poetry.scripts]
 XyroSub = "XyroSub.__main__:main"
