@@ -11,7 +11,7 @@ packages = [
 [tool.poetry.dependencies]
 python = "^3.10"
 pyrogram = { git = "https://github.com/KurimuzonAkuma/pyrogram.git", tag = "v2.1.32" }
-pycryptodomex = "3.17.0"
+pycryptodomex = "3.23.0"
 pyyaml = "6.0.1"
 sqlalchemy = "2.0.29"
 alembic = "1.13.1"
