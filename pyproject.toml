@@ -17,7 +17,7 @@ sqlalchemy = "2.0.29"
 alembic = "1.13.1"
 uuid7 = "^0.1.0"
 aiosqlite = "^0.20.0"
-asyncpg = "^0.29.0"
+asyncpg = ">=0.29,<0.32"
 aiomysql = "^0.2.0"
 tgcrypto = { git = "https://github.com/pyrogram/tgcrypto", tag = "v1.2.5" }
 cachetools = "5.5.0"
